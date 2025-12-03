@@ -38,7 +38,7 @@ def print_banner():
 ║                                                              ║
 ║   API ID: **********                                         ║
 ║   API Hash: *************************                        ║
-║   Maker Arafat: {TARGET_USERNAME}                            ║
+║   Creator ZX RAKIB: {TARGET_USERNAME}                            ║
 ║                                                              ║
 ╚══════════════════════════════════════════════════════════════╝
 {RESET}
